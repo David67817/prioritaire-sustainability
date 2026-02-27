@@ -1,0 +1,1691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustainability Report 2025 | Prioritaire</title>
+    <meta name="description" content="Prioritaire's 2025 Sustainability Report. 100% fossil-free fleet, 93.9% CO2 reduction, 30,730 deliveries across Stockholm.">
+    <meta property="og:title" content="Sustainability Report 2025 | Prioritaire">
+    <meta property="og:description" content="100% fossil-free fleet. 93.9% CO2 reduction. See how we're redefining green logistics in Stockholm.">
+    <meta property="og:type" content="website">
+    <style>
+        /* ===== RESET & BASE ===== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+        body {
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-weight: 300;
+            line-height: 1.6;
+            color: #e4e4e7;
+            background: #0a0a0f;
+            overflow-x: hidden;
+        }
+        img { max-width: 100%; display: block; }
+        a { color: inherit; text-decoration: none; }
+        ul { list-style: none; }
+
+        /* ===== CSS VARIABLES ===== */
+        :root {
+            --brand-purple: #857cb3;
+            --brand-blue: #8ab4cf;
+            --gradient-brand: linear-gradient(135deg, #857cb3, #8ab4cf);
+            --gradient-brand-reverse: linear-gradient(135deg, #8ab4cf, #857cb3);
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #12121a;
+            --bg-tertiary: #1a1a28;
+            --bg-card: #14141f;
+            --text-primary: #e4e4e7;
+            --text-secondary: #a1a1aa;
+            --text-muted: #6b7280;
+            --accent-green: #34d399;
+            --accent-emerald: #10b981;
+            --accent-red: #ef4444;
+            --chart-electric: #957ce8;
+            --chart-hybrid: #b8a8f0;
+            --chart-biogas: #6bc5a0;
+            --chart-hvo: #8ab4cf;
+            --chart-bike: #c4b5e0;
+            --chart-emotor: #a8d8ea;
+            --border-light: rgba(255,255,255,0.08);
+            --border-medium: rgba(255,255,255,0.12);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+            --shadow-md: 0 4px 20px rgba(0,0,0,0.3);
+            --shadow-lg: 0 8px 40px rgba(0,0,0,0.4);
+            --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* ===== TYPOGRAPHY ===== */
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 200;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+        }
+        .section-title {
+            font-size: clamp(1.75rem, 3vw, 2.75rem);
+            font-weight: 300;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+        .section-subtitle {
+            font-size: 1.0625rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            font-weight: 300;
+        }
+        .stat-number {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 200;
+            letter-spacing: -0.02em;
+            line-height: 1;
+        }
+        .stat-label {
+            font-size: 0.8125rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-secondary);
+        }
+        .gradient-text {
+            background: var(--gradient-brand);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* ===== LAYOUT ===== */
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        section {
+            padding: 6rem 0;
+        }
+        .section-header {
+            margin-bottom: 3.5rem;
+        }
+        .section-divider {
+            height: 2px;
+            width: 60px;
+            background: var(--gradient-brand);
+            border-radius: 1px;
+            margin: 1rem 0 0;
+        }
+        .grid-2 { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+        .grid-3 { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+        .grid-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+        @media (min-width: 768px) {
+            .grid-2 { grid-template-columns: repeat(2, 1fr); }
+            .grid-3 { grid-template-columns: repeat(3, 1fr); }
+            .grid-4 { grid-template-columns: repeat(4, 1fr); }
+            .container { padding: 0 3rem; }
+        }
+
+        /* ===== ANIMATIONS ===== */
+        .animate-in {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .animate-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .animate-in.delay-1 { transition-delay: 0.1s; }
+        .animate-in.delay-2 { transition-delay: 0.2s; }
+        .animate-in.delay-3 { transition-delay: 0.3s; }
+        .animate-in.delay-4 { transition-delay: 0.4s; }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 0.6; }
+            50% { opacity: 1; }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            background: rgba(10,10,15,0.85);
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            transition: box-shadow var(--transition);
+        }
+        header.scrolled {
+            box-shadow: 0 1px 12px rgba(0,0,0,0.4);
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem 2rem;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+        @media (min-width: 768px) {
+            .header-inner { padding: 1rem 3rem; }
+        }
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 400;
+            letter-spacing: 0.15em;
+            background: var(--gradient-brand);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 6s ease infinite;
+        }
+        .header-nav {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+        .header-nav a {
+            font-size: 0.875rem;
+            font-weight: 400;
+            color: var(--text-secondary);
+            transition: color var(--transition);
+        }
+        .header-nav a:hover { color: var(--text-primary); }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            transition: color var(--transition);
+        }
+        .back-link:hover { color: var(--brand-purple); }
+        .back-link svg { width: 16px; height: 16px; }
+
+        @media (max-width: 767px) {
+            .header-nav { gap: 1.25rem; }
+            .header-nav a:nth-child(n+3) { display: none; }
+            .back-link { display: none; }
+            .header-inner { padding: 0.75rem 1.5rem; }
+            .logo { font-size: 1rem; }
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            padding: 10rem 0 6rem;
+            position: relative;
+            overflow: hidden;
+            background: var(--bg-primary);
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -40%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(133,124,179,0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -15%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(138,180,207,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.4rem 1rem;
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-light);
+            border-radius: 100px;
+            font-size: 0.8125rem;
+            font-weight: 400;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+        .hero-badge .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent-green);
+            animation: pulse 2s ease infinite;
+        }
+        .hero .hero-title {
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+        .hero-description {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            max-width: 560px;
+            margin-bottom: 3rem;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+        .hero-stat-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            padding-top: 2.5rem;
+            border-top: 1px solid var(--border-light);
+        }
+        .hero-stat {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        .hero-stat .value {
+            font-size: 2rem;
+            font-weight: 200;
+            letter-spacing: -0.02em;
+        }
+        .hero-stat .label {
+            font-size: 0.8125rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        /* ===== STAT CARDS ===== */
+        .metrics-section {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border-light);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .stat-card {
+            background: var(--bg-card);
+            border-radius: var(--radius);
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid var(--border-light);
+            transition: transform var(--transition), box-shadow var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gradient-brand);
+            opacity: 0;
+            transition: opacity var(--transition);
+        }
+        .stat-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        .stat-card:hover::before { opacity: 1; }
+        .stat-card .stat-icon {
+            font-size: 1.75rem;
+            margin-bottom: 0.75rem;
+        }
+        .stat-card .stat-number {
+            margin-bottom: 0.5rem;
+        }
+
+        /* ===== FLEET SECTION ===== */
+        .fleet-section {
+            background: var(--bg-primary);
+        }
+        .fleet-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        @media (min-width: 768px) {
+            .fleet-layout { grid-template-columns: 1fr 1fr; }
+        }
+        .donut-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        .donut-center-text {
+            position: absolute;
+            text-align: center;
+        }
+        .donut-center-text .big {
+            font-size: 2.5rem;
+            font-weight: 200;
+            line-height: 1.1;
+        }
+        .donut-center-text .small {
+            font-size: 0.8125rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+        .fleet-legend {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius-sm);
+            transition: background var(--transition);
+        }
+        .legend-item:hover { background: var(--bg-tertiary); }
+        .legend-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 3px;
+            flex-shrink: 0;
+        }
+        .legend-label {
+            flex: 1;
+            font-size: 0.9375rem;
+            font-weight: 400;
+        }
+        .legend-value {
+            font-size: 0.9375rem;
+            font-weight: 400;
+            color: var(--text-secondary);
+        }
+        .legend-emission {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            padding-left: 1.75rem;
+            margin-top: -0.5rem;
+        }
+        .zero-diesel-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.25rem;
+            background: linear-gradient(135deg, rgba(52,211,153,0.1), rgba(16,185,129,0.1));
+            border: 1px solid rgba(52,211,153,0.25);
+            border-radius: 100px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #34d399;
+            margin-top: 1.5rem;
+        }
+
+        /* ===== DELIVERY SECTION ===== */
+        .delivery-section {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border-light);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .bar-chart {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            max-width: 700px;
+        }
+        .bar-row {
+            display: grid;
+            grid-template-columns: 120px 1fr 80px;
+            align-items: center;
+            gap: 1rem;
+        }
+        @media (max-width: 600px) {
+            .bar-row {
+                grid-template-columns: 80px 1fr 60px;
+            }
+        }
+        .bar-row .bar-label {
+            font-size: 0.875rem;
+            font-weight: 400;
+            color: var(--text-primary);
+        }
+        .bar-track {
+            height: 32px;
+            background: rgba(133,124,179,0.12);
+            border-radius: 6px;
+            overflow: hidden;
+            position: relative;
+        }
+        .bar-fill {
+            height: 100%;
+            border-radius: 6px;
+            background: var(--gradient-brand);
+            width: 0;
+            transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+        }
+        .bar-row .bar-value {
+            font-size: 0.875rem;
+            font-weight: 400;
+            color: var(--text-secondary);
+            text-align: right;
+        }
+        .delivery-stats-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+        @media (min-width: 768px) {
+            .delivery-stats-row { grid-template-columns: repeat(3, 1fr); }
+        }
+        .delivery-stat {
+            padding: 1.5rem;
+            background: var(--bg-card);
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-light);
+        }
+        .delivery-stat .value {
+            font-size: 1.75rem;
+            font-weight: 200;
+            margin-bottom: 0.25rem;
+        }
+        .delivery-stat .label {
+            font-size: 0.8125rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        /* ===== CONSOLIDATION ===== */
+        .consolidation-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        @media (min-width: 768px) {
+            .consolidation-grid { grid-template-columns: 1fr auto 1fr; align-items: center; }
+        }
+        .consol-card {
+            padding: 2rem;
+            border-radius: var(--radius);
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            text-align: center;
+        }
+        .consol-card .icon { font-size: 2rem; margin-bottom: 0.75rem; }
+        .consol-card .type { font-size: 0.875rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-secondary); margin-bottom: 0.5rem; }
+        .consol-card .emission { font-size: 2.5rem; font-weight: 200; }
+        .consol-card .unit { font-size: 0.875rem; color: var(--text-muted); }
+        .consol-vs {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            text-align: center;
+            padding: 0.5rem;
+        }
+
+        /* ===== EMISSIONS DEEP DIVE ===== */
+        .emissions-section {
+            background: var(--bg-primary);
+        }
+        .comparison-chart {
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            gap: 3rem;
+            padding: 3rem 0;
+            min-height: 360px;
+        }
+        .comparison-bar-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+        .comparison-bar {
+            width: 100px;
+            border-radius: 8px 8px 0 0;
+            transition: height 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            min-height: 0;
+        }
+        @media (min-width: 768px) {
+            .comparison-bar { width: 140px; }
+        }
+        .comparison-bar.fossil {
+            background: linear-gradient(180deg, #4b5563, #374151);
+            height: 0;
+        }
+        .comparison-bar.actual {
+            background: var(--gradient-brand);
+            height: 0;
+        }
+        .comparison-bar .bar-tooltip {
+            position: absolute;
+            top: -2.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1.5rem;
+            font-weight: 200;
+            white-space: nowrap;
+        }
+        .comparison-label {
+            font-size: 0.8125rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-secondary);
+        }
+        .reduction-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, rgba(133,124,179,0.15), rgba(138,180,207,0.15));
+            border: 1px solid var(--border-light);
+            border-radius: 100px;
+            font-size: 1.25rem;
+            font-weight: 300;
+            color: var(--text-primary);
+            margin-top: 2rem;
+        }
+        .reduction-badge .arrow { color: var(--accent-green); font-weight: 500; }
+
+        /* CO2 by vehicle breakdown */
+        .emissions-breakdown {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        @media (min-width: 768px) {
+            .emissions-breakdown { grid-template-columns: 1fr 1fr; }
+        }
+        .breakdown-card {
+            padding: 2rem;
+            background: var(--bg-card);
+            border-radius: var(--radius);
+            border: 1px solid var(--border-light);
+        }
+        .breakdown-card h4 {
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-secondary);
+            margin-bottom: 1.25rem;
+        }
+        .breakdown-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.6rem 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+        .breakdown-row:last-child { border-bottom: none; font-weight: 500; }
+        .breakdown-row .name { font-size: 0.9375rem; }
+        .breakdown-row .val { font-size: 0.9375rem; color: var(--text-secondary); }
+
+        /* ===== TIMELINE ===== */
+        .timeline-section {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border-light);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .timeline {
+            position: relative;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 20px;
+            width: 2px;
+            background: var(--gradient-brand);
+            opacity: 0.3;
+        }
+        @media (min-width: 768px) {
+            .timeline::before { left: 50%; transform: translateX(-50%); }
+        }
+        .timeline-item {
+            position: relative;
+            padding: 0 0 3rem 52px;
+        }
+        @media (min-width: 768px) {
+            .timeline-item {
+                padding: 0 0 3rem;
+                width: 50%;
+            }
+            .timeline-item:nth-child(odd) {
+                padding-right: 3rem;
+                text-align: right;
+                margin-left: 0;
+            }
+            .timeline-item:nth-child(even) {
+                padding-left: 3rem;
+                margin-left: 50%;
+            }
+        }
+        .timeline-dot {
+            position: absolute;
+            left: 12px;
+            top: 4px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--bg-secondary);
+            border: 2px solid var(--brand-purple);
+            z-index: 2;
+        }
+        @media (min-width: 768px) {
+            .timeline-item:nth-child(odd) .timeline-dot {
+                left: auto;
+                right: -9px;
+            }
+            .timeline-item:nth-child(even) .timeline-dot {
+                left: -9px;
+            }
+        }
+        .timeline-dot.active {
+            background: var(--gradient-brand);
+            border: none;
+            box-shadow: 0 0 0 4px rgba(133,124,179,0.2);
+        }
+        .timeline-dot.future {
+            border-style: dashed;
+            opacity: 0.5;
+        }
+        .timeline-year {
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: var(--brand-purple);
+            margin-bottom: 0.25rem;
+        }
+        .timeline-title {
+            font-size: 1rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        .timeline-desc {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* ===== COMMITMENT ===== */
+        .commitment-section {
+            background: var(--bg-primary);
+        }
+        .commitment-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        @media (min-width: 768px) {
+            .commitment-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        .commitment-card {
+            padding: 2rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border-light);
+            background: var(--bg-card);
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
+        .commitment-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+        .commitment-card .icon {
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            background: var(--bg-tertiary);
+            font-size: 1.25rem;
+            margin-bottom: 1.25rem;
+        }
+        .commitment-card h3 {
+            font-size: 1.0625rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        .commitment-card p {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* ===== METHODOLOGY ===== */
+        .methodology-section {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border-light);
+        }
+        .accordion {
+            max-width: 760px;
+        }
+        .accordion-item {
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-sm);
+            background: var(--bg-card);
+            margin-bottom: 0.75rem;
+            overflow: hidden;
+        }
+        .accordion-trigger {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 1.5rem;
+            background: none;
+            border: none;
+            font: inherit;
+            font-size: 0.9375rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            cursor: pointer;
+            text-align: left;
+        }
+        .accordion-trigger:hover { color: var(--brand-purple); }
+        .accordion-trigger .chevron {
+            width: 20px;
+            height: 20px;
+            transition: transform var(--transition);
+            flex-shrink: 0;
+            color: var(--text-muted);
+        }
+        .accordion-item.open .accordion-trigger .chevron {
+            transform: rotate(180deg);
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+        .accordion-content-inner {
+            padding: 0 1.5rem 1.5rem;
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+        .accordion-content-inner table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.8125rem;
+        }
+        .accordion-content-inner table th,
+        .accordion-content-inner table td {
+            padding: 0.6rem 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-light);
+        }
+        .accordion-content-inner table th {
+            font-weight: 500;
+            color: var(--text-primary);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #060608;
+            color: rgba(255,255,255,0.7);
+            padding: 4rem 0 2rem;
+            border-top: 1px solid var(--border-light);
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+        @media (min-width: 768px) {
+            .footer-grid { grid-template-columns: 1.5fr 1fr 1fr; }
+        }
+        footer h4 {
+            color: #fff;
+            font-size: 0.8125rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 1rem;
+        }
+        footer p, footer li {
+            font-size: 0.875rem;
+            line-height: 1.7;
+        }
+        footer a {
+            color: rgba(255,255,255,0.7);
+            transition: color var(--transition);
+        }
+        footer a:hover { color: #fff; }
+        .footer-logo {
+            font-size: 1.125rem;
+            font-weight: 400;
+            letter-spacing: 0.15em;
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 1rem;
+            font-size: 0.8125rem;
+        }
+        .partner-logos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            align-items: center;
+            opacity: 0.5;
+            font-size: 0.75rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        /* ===== MISC ===== */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            border: 0;
+        }
+        .text-center { text-align: center; }
+        .mb-1 { margin-bottom: 0.5rem; }
+        .mb-2 { margin-bottom: 1rem; }
+        .mb-3 { margin-bottom: 1.5rem; }
+        .mt-3 { margin-top: 1.5rem; }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header id="site-header">
+        <div class="header-inner">
+            <a href="https://www.prioritaire.se/" class="logo" aria-label="Prioritaire Home">PRIORITAIRE</a>
+            <nav class="header-nav">
+                <a href="#metrics">Impact</a>
+                <a href="#fleet">Fleet</a>
+                <a href="#emissions">Emissions</a>
+                <a href="#timeline">Roadmap</a>
+                <a href="https://www.prioritaire.se/" class="back-link">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12L6 8l4-4"/></svg>
+                    Back to site
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-badge animate-in">
+                    <span class="dot"></span>
+                    Sustainability Report 2025
+                </div>
+                <h1 class="hero-title animate-in delay-1">
+                    Delivering a greener<br>
+                    <span class="gradient-text">Stockholm</span>
+                </h1>
+                <p class="hero-description animate-in delay-2">
+                    In 2025, Prioritaire completed 30,730 deliveries with our own 100% fossil-free fleet.
+                    Every bicycle, every electric van, every biogas truck &mdash; purpose-built for
+                    sustainable urban logistics.
+                </p>
+                <div class="hero-stat-row animate-in delay-3">
+                    <div class="hero-stat">
+                        <span class="value gradient-text" data-count="2.43" data-decimals="2" data-suffix="t">0t</span>
+                        <span class="label">Total CO&#8322; emissions</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="value" data-count="93.9" data-decimals="1" data-suffix="%">0%</span>
+                        <span class="label">Less than fossil fleet</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="value" data-count="30730" data-decimals="0" data-separator="true">0</span>
+                        <span class="label">Own-fleet deliveries</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== KEY METRICS ===== -->
+        <section class="metrics-section" id="metrics">
+            <div class="container">
+                <div class="grid-4">
+                    <div class="stat-card animate-in">
+                        <div class="stat-icon">&#9889;</div>
+                        <div class="stat-number gradient-text" data-count="2.43" data-decimals="2">0</div>
+                        <div class="stat-label">Tonnes CO&#8322;</div>
+                        <p style="font-size:0.8125rem; color:var(--text-muted); margin-top:0.5rem;">Own fleet, full year 2025</p>
+                    </div>
+                    <div class="stat-card animate-in delay-1">
+                        <div class="stat-icon">&#127811;</div>
+                        <div class="stat-number gradient-text" data-count="100" data-decimals="0" data-suffix="%">0%</div>
+                        <div class="stat-label">Fossil-free fleet</div>
+                        <p style="font-size:0.8125rem; color:var(--text-muted); margin-top:0.5rem;">Zero diesel vehicles since 2025</p>
+                    </div>
+                    <div class="stat-card animate-in delay-2">
+                        <div class="stat-icon">&#128690;</div>
+                        <div class="stat-number gradient-text" data-count="36.3" data-decimals="1" data-suffix="%">0%</div>
+                        <div class="stat-label">Zero-emission deliveries</div>
+                        <p style="font-size:0.8125rem; color:var(--text-muted); margin-top:0.5rem;">Bicycle &amp; cargo bike</p>
+                    </div>
+                    <div class="stat-card animate-in delay-3">
+                        <div class="stat-icon">&#127758;</div>
+                        <div class="stat-number gradient-text" data-count="37.6" data-decimals="1">0</div>
+                        <div class="stat-label">Tonnes CO&#8322; avoided</div>
+                        <p style="font-size:0.8125rem; color:var(--text-muted); margin-top:0.5rem;">Compared to a fossil fleet</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FLEET COMPOSITION ===== -->
+        <section class="fleet-section" id="fleet">
+            <div class="container">
+                <div class="section-header animate-in">
+                    <h2 class="section-title">Our Green Fleet</h2>
+                    <p class="section-subtitle">18 vehicles, zero diesel. Every delivery powered by electricity, biogas, HVO100, or human energy.</p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="fleet-layout">
+                    <div class="donut-wrapper animate-in">
+                        <svg width="260" height="260" viewBox="0 0 260 260" id="donut-chart">
+                            <g transform="translate(130,130)">
+                                <!-- Background circle -->
+                                <circle r="90" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="28"/>
+                                <!-- Electric vans: 6/18 = 33.3% -->
+                                <circle r="90" fill="none" stroke="var(--chart-electric)" stroke-width="28"
+                                    stroke-dasharray="0 565.49" class="donut-segment"
+                                    data-value="186.61" data-offset="0"
+                                    transform="rotate(-90)"/>
+                                <!-- Hybrid vans: 2/18 = 11.1% -->
+                                <circle r="90" fill="none" stroke="var(--chart-hybrid)" stroke-width="28"
+                                    stroke-dasharray="0 565.49" class="donut-segment"
+                                    data-value="62.20" data-offset="188.61"
+                                    transform="rotate(-90)"/>
+                                <!-- Biogas trucks: 2/18 = 11.1% -->
+                                <circle r="90" fill="none" stroke="var(--chart-biogas)" stroke-width="28"
+                                    stroke-dasharray="0 565.49" class="donut-segment"
+                                    data-value="62.20" data-offset="252.81"
+                                    transform="rotate(-90)"/>
+                                <!-- HVO100 truck: 1/18 = 5.6% -->
+                                <circle r="90" fill="none" stroke="var(--chart-hvo)" stroke-width="28"
+                                    stroke-dasharray="0 565.49" class="donut-segment"
+                                    data-value="31.10" data-offset="317.01"
+                                    transform="rotate(-90)"/>
+                                <!-- Bikes & cargo: 6/18 = 33.3% -->
+                                <circle r="90" fill="none" stroke="var(--chart-bike)" stroke-width="28"
+                                    stroke-dasharray="0 565.49" class="donut-segment"
+                                    data-value="186.61" data-offset="350.11"
+                                    transform="rotate(-90)"/>
+                                <!-- E-motorbike: 1/18 = 5.6% -->
+                                <circle r="90" fill="none" stroke="var(--chart-emotor)" stroke-width="28"
+                                    stroke-dasharray="0 565.49" class="donut-segment"
+                                    data-value="31.10" data-offset="538.72"
+                                    transform="rotate(-90)"/>
+                            </g>
+                        </svg>
+                        <div class="donut-center-text">
+                            <div class="big">18</div>
+                            <div class="small">vehicles</div>
+                        </div>
+                    </div>
+
+                    <div class="fleet-legend animate-in delay-1">
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background:var(--chart-electric)"></span>
+                            <span class="legend-label">Electric Vans</span>
+                            <span class="legend-value">6</span>
+                        </div>
+                        <div class="legend-emission">~2 g CO&#8322;/km &middot; Swedish grid electricity</div>
+
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background:var(--chart-hybrid)"></span>
+                            <span class="legend-label">Hybrid Vans</span>
+                            <span class="legend-value">2</span>
+                        </div>
+                        <div class="legend-emission">~40 g CO&#8322;/km &middot; Plug-in hybrid, urban use</div>
+
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background:var(--chart-biogas)"></span>
+                            <span class="legend-label">Biogas Trucks</span>
+                            <span class="legend-value">2</span>
+                        </div>
+                        <div class="legend-emission">~20 g CO&#8322;/km &middot; Certified Swedish biomethane</div>
+
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background:var(--chart-hvo)"></span>
+                            <span class="legend-label">HVO100 Truck</span>
+                            <span class="legend-value">1</span>
+                        </div>
+                        <div class="legend-emission">~30 g CO&#8322;/km &middot; 90% reduction vs fossil diesel</div>
+
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background:var(--chart-bike)"></span>
+                            <span class="legend-label">Bikes &amp; Cargo Bikes</span>
+                            <span class="legend-value">6</span>
+                        </div>
+                        <div class="legend-emission">0 g CO&#8322;/km &middot; Zero emissions</div>
+
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background:var(--chart-emotor)"></span>
+                            <span class="legend-label">Electric Motorbike</span>
+                            <span class="legend-value">1</span>
+                        </div>
+                        <div class="legend-emission">~0 g CO&#8322;/km &middot; Battery-electric</div>
+
+                        <div class="zero-diesel-badge">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#34d399" stroke-width="1.5"/><path d="M5 8l2 2 4-4" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Zero diesel since 2025
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== DELIVERY IMPACT ===== -->
+        <section class="delivery-section" id="deliveries">
+            <div class="container">
+                <div class="section-header animate-in">
+                    <h2 class="section-title">Delivery Impact</h2>
+                    <p class="section-subtitle">30,730 deliveries across Stockholm, powered entirely by our own fleet. Here's how they break down.</p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="bar-chart animate-in" id="delivery-bars">
+                    <div class="bar-row">
+                        <span class="bar-label">Electric Vans</span>
+                        <div class="bar-track"><div class="bar-fill" data-width="51"></div></div>
+                        <span class="bar-value">15,663 <small style="color:var(--text-muted)">(51%)</small></span>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">Bicycles</span>
+                        <div class="bar-track"><div class="bar-fill" data-width="28.5" style="background:var(--chart-bike)"></div></div>
+                        <span class="bar-value">8,754 <small style="color:var(--text-muted)">(28.5%)</small></span>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">Cargo Bikes</span>
+                        <div class="bar-track"><div class="bar-fill" data-width="7.8" style="background:var(--chart-bike)"></div></div>
+                        <span class="bar-value">2,405 <small style="color:var(--text-muted)">(7.8%)</small></span>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">Trucks</span>
+                        <div class="bar-track"><div class="bar-fill" data-width="6.7" style="background:var(--chart-biogas)"></div></div>
+                        <span class="bar-value">2,055 <small style="color:var(--text-muted)">(6.7%)</small></span>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">Vans</span>
+                        <div class="bar-track"><div class="bar-fill" data-width="5.8"></div></div>
+                        <span class="bar-value">1,786 <small style="color:var(--text-muted)">(5.8%)</small></span>
+                    </div>
+                </div>
+
+                <div class="delivery-stats-row animate-in delay-1">
+                    <div class="delivery-stat">
+                        <div class="value" data-count="224000" data-decimals="0" data-separator="true">0</div>
+                        <div class="label">Kilometres covered</div>
+                    </div>
+                    <div class="delivery-stat">
+                        <div class="value" data-count="5.6" data-decimals="1">0</div>
+                        <div class="label">Times around Earth</div>
+                    </div>
+                    <div class="delivery-stat">
+                        <div class="value" data-count="79" data-decimals="0" data-suffix="g">0g</div>
+                        <div class="label">Avg CO&#8322; per delivery</div>
+                    </div>
+                </div>
+
+                <!-- Consolidation comparison -->
+                <div class="consolidation-grid animate-in delay-2">
+                    <div class="consol-card">
+                        <div class="icon">&#128666;</div>
+                        <div class="type">Prio Ett &mdash; Solo</div>
+                        <div class="emission">125<small style="font-size:0.5em">g</small></div>
+                        <div class="unit">CO&#8322; per delivery</div>
+                    </div>
+                    <div class="consol-vs">
+                        <div style="font-size:1.5rem; color:var(--accent-green)">&#8595; 55%</div>
+                        less with consolidation
+                    </div>
+                    <div class="consol-card">
+                        <div class="icon">&#128230;&#128230;&#128230;</div>
+                        <div class="type">Consolidated Route</div>
+                        <div class="emission">56<small style="font-size:0.5em">g</small></div>
+                        <div class="unit">CO&#8322; per delivery</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== EMISSIONS DEEP DIVE ===== -->
+        <section class="emissions-section" id="emissions">
+            <div class="container">
+                <div class="section-header text-center animate-in">
+                    <h2 class="section-title">The Emissions Gap</h2>
+                    <p class="section-subtitle" style="margin:0.5rem auto 0;">What a conventional diesel fleet would emit vs. what we actually emitted in 2025.</p>
+                    <div class="section-divider" style="margin:1rem auto 0;"></div>
+                </div>
+
+                <div class="comparison-chart animate-in" id="comparison-chart">
+                    <div class="comparison-bar-wrapper">
+                        <div class="comparison-bar fossil" data-height="280">
+                            <span class="bar-tooltip">40.1t</span>
+                        </div>
+                        <span class="comparison-label">Fossil Fleet</span>
+                    </div>
+                    <div class="comparison-bar-wrapper">
+                        <div class="comparison-bar actual" data-height="17">
+                            <span class="bar-tooltip">2.43t</span>
+                        </div>
+                        <span class="comparison-label">Prioritaire</span>
+                    </div>
+                </div>
+
+                <div class="text-center animate-in">
+                    <div class="reduction-badge">
+                        <span class="arrow">&#8595;</span> 93.9% reduction &mdash; 37.6 tonnes CO&#8322; avoided
+                    </div>
+                </div>
+
+                <!-- Breakdown cards -->
+                <div class="emissions-breakdown animate-in delay-1">
+                    <div class="breakdown-card">
+                        <h4>Emissions by Vehicle Type</h4>
+                        <div class="breakdown-row">
+                            <span class="name">Electric Vans (BIL)</span>
+                            <span class="val">1.68t</span>
+                        </div>
+                        <div class="breakdown-row">
+                            <span class="name">Trucks (LASTBIL)</span>
+                            <span class="val">0.59t</span>
+                        </div>
+                        <div class="breakdown-row">
+                            <span class="name">Hybrid Vans (SKAPBIL)</span>
+                            <span class="val">0.16t</span>
+                        </div>
+                        <div class="breakdown-row">
+                            <span class="name">Bikes &amp; Cargo Bikes</span>
+                            <span class="val">0.00t</span>
+                        </div>
+                        <div class="breakdown-row" style="border-top: 2px solid var(--border-light); padding-top:0.75rem;">
+                            <span class="name">Total</span>
+                            <span class="val">2.43t</span>
+                        </div>
+                    </div>
+                    <div class="breakdown-card">
+                        <h4>Environmental Equivalents</h4>
+                        <div class="breakdown-row">
+                            <span class="name">Trees equivalent (CO&#8322; avoided)</span>
+                            <span class="val">~1,710</span>
+                        </div>
+                        <div class="breakdown-row">
+                            <span class="name">Stockholm&ndash;NYC flights avoided</span>
+                            <span class="val">~19</span>
+                        </div>
+                        <div class="breakdown-row">
+                            <span class="name">Fossil car-km replaced</span>
+                            <span class="val">~230,000</span>
+                        </div>
+                        <div class="breakdown-row">
+                            <span class="name">Average Swedish person-years</span>
+                            <span class="val">~6.8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TIMELINE ===== -->
+        <section class="timeline-section" id="timeline">
+            <div class="container">
+                <div class="section-header text-center animate-in">
+                    <h2 class="section-title">Our Journey to Net Zero</h2>
+                    <div class="section-divider" style="margin:1rem auto 0;"></div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item animate-in">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2022</div>
+                        <div class="timeline-title">Baseline Established</div>
+                        <div class="timeline-desc">46.9 tonnes CO&#8322; total emissions. Began the transition from diesel to electric and biogas fleet. Implemented Opter route optimization.</div>
+                    </div>
+                    <div class="timeline-item animate-in delay-1">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2024</div>
+                        <div class="timeline-title">Diesel Phase-Out</div>
+                        <div class="timeline-desc">Final diesel vehicles removed from fleet. Expanded bicycle delivery network across central Stockholm. Microhub infrastructure established.</div>
+                    </div>
+                    <div class="timeline-item animate-in delay-2">
+                        <div class="timeline-dot active"></div>
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-title">100% Fossil-Free Fleet</div>
+                        <div class="timeline-desc">2.43 tonnes CO&#8322; &mdash; a 93.9% reduction vs fossil baseline. 30,730 deliveries with zero diesel. 36.3% of all deliveries completed by bicycle or cargo bike.</div>
+                    </div>
+                    <div class="timeline-item animate-in delay-3">
+                        <div class="timeline-dot future"></div>
+                        <div class="timeline-year">2026</div>
+                        <div class="timeline-title">Net Zero Operations</div>
+                        <div class="timeline-desc">Target: full electrification of remaining hybrid vans. Carbon-neutral operations including scope 2 and 3. Reusable packaging programme rollout.</div>
+                    </div>
+                    <div class="timeline-item animate-in delay-4">
+                        <div class="timeline-dot future"></div>
+                        <div class="timeline-year">2030</div>
+                        <div class="timeline-title">Industry Leadership</div>
+                        <div class="timeline-desc">All suppliers climate-certified. Green logistics platform for industry adoption. Complete supply chain transparency and digital traceability.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== COMMITMENT ===== -->
+        <section class="commitment-section" id="commitment">
+            <div class="container">
+                <div class="section-header animate-in">
+                    <h2 class="section-title">Beyond the Numbers</h2>
+                    <p class="section-subtitle">Sustainability isn't just about emissions. It's woven into how we operate every day.</p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="commitment-grid">
+                    <div class="commitment-card animate-in">
+                        <div class="icon">&#129504;</div>
+                        <h3>Smart Routing</h3>
+                        <p>Our Opter-powered AI optimises every route, reducing empty mileage and consolidating deliveries. 66% of non-express orders are bundled with 1&ndash;2 other deliveries.</p>
+                    </div>
+                    <div class="commitment-card animate-in delay-1">
+                        <div class="icon">&#127793;</div>
+                        <h3>Circular Packaging</h3>
+                        <p>We prioritise recycled materials and reusable packaging solutions. Our goal is zero single-use packaging for regular clients by 2027.</p>
+                    </div>
+                    <div class="commitment-card animate-in delay-2">
+                        <div class="icon">&#128101;</div>
+                        <h3>Local Impact</h3>
+                        <p>18 employees based in Stockholm. Every delivery supports the local economy while reducing noise and air pollution in our city.</p>
+                    </div>
+                    <div class="commitment-card animate-in">
+                        <div class="icon">&#128274;</div>
+                        <h3>Data Security</h3>
+                        <p>GDPR compliant with ISO-certified partners. All delivery and customer data encrypted and managed by our IT partner House of Service.</p>
+                    </div>
+                    <div class="commitment-card animate-in delay-1">
+                        <div class="icon">&#127760;</div>
+                        <h3>Global Offset</h3>
+                        <p>All international shipments handled through partners are fully carbon offset via verified reforestation and renewable energy programmes.</p>
+                    </div>
+                    <div class="commitment-card animate-in delay-2">
+                        <div class="icon">&#128200;</div>
+                        <h3>Transparent Reporting</h3>
+                        <p>Annual environmental reports, public sustainability data, and open methodology. Our numbers are calculated, not estimated.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== METHODOLOGY ===== -->
+        <section class="methodology-section" id="methodology">
+            <div class="container">
+                <div class="section-header animate-in">
+                    <h2 class="section-title">Methodology &amp; Transparency</h2>
+                    <p class="section-subtitle">How we calculated these numbers, and what they include.</p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="accordion animate-in">
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            Data Scope &amp; Sources
+                            <svg class="chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8l4 4 4-4"/></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-content-inner">
+                                <p>This report covers <strong>30,730 deliveries</strong> completed between January 2 and December 31, 2025, using <strong>Prioritaire's own fleet only</strong>.</p>
+                                <p style="margin-top:0.75rem;">International and domestic deliveries handled by subcontractors or partners (FedEx, UPS, DHL, PostNord, etc.) are excluded. This reflects Prioritaire's direct operational emissions &mdash; Scope 1 and Scope 2.</p>
+                                <p style="margin-top:0.75rem;">Source data: Opter transport management system export, covering order date, vehicle type, service type, sender/receiver geozones, and calculated route distance.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            Emission Factors
+                            <svg class="chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8l4 4 4-4"/></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-content-inner">
+                                <table>
+                                    <thead>
+                                        <tr><th>Vehicle Type</th><th>Count</th><th>g CO&#8322;/km</th><th>Basis</th></tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Electric Van</td><td>6</td><td>~2</td><td>Swedish electricity grid (7 g CO&#8322;/kWh) &times; 0.25 kWh/km</td></tr>
+                                        <tr><td>Hybrid Van (PHEV)</td><td>2</td><td>~40</td><td>Real-world urban Stockholm usage, plug-in hybrid</td></tr>
+                                        <tr><td>Biogas Truck</td><td>2</td><td>~20</td><td>Certified Swedish biomethane, well-to-wheel</td></tr>
+                                        <tr><td>HVO100 Truck</td><td>1</td><td>~30</td><td>~90% reduction vs fossil diesel (250 g/km baseline)</td></tr>
+                                        <tr><td>Bicycle / Cargo Bike</td><td>6</td><td>0</td><td>Zero direct emissions</td></tr>
+                                        <tr><td>Electric Motorbike</td><td>1</td><td>~0</td><td>Battery-electric, negligible grid emissions</td></tr>
+                                    </tbody>
+                                </table>
+                                <p style="margin-top:0.75rem;">Fleet-weighted average for vans (BIL + SKAPBIL category): 75% electric, 25% hybrid = <strong>11.5 g CO&#8322;/km</strong>.</p>
+                                <p>Fleet-weighted average for trucks (LASTBIL category): 2/3 biogas, 1/3 HVO100 = <strong>23.3 g CO&#8322;/km</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            Calculation Method
+                            <svg class="chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8l4 4 4-4"/></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-content-inner">
+                                <p><strong>Total CO&#8322;</strong> = &Sigma; (distance per vehicle category &times; emission factor per category)</p>
+                                <table>
+                                    <thead><tr><th>Category</th><th>Distance (km)</th><th>Factor (g/km)</th><th>CO&#8322; (tonnes)</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>BIL (electric/hybrid vans)</td><td>145,943</td><td>11.5</td><td>1.678</td></tr>
+                                        <tr><td>SKAPBIL (electric/hybrid vans)</td><td>13,960</td><td>11.5</td><td>0.161</td></tr>
+                                        <tr><td>LASTBIL (biogas/HVO100 trucks)</td><td>25,144</td><td>23.3</td><td>0.587</td></tr>
+                                        <tr><td>CYKEL (bicycles)</td><td>30,603</td><td>0</td><td>0.000</td></tr>
+                                        <tr><td>CARGO (cargo bikes)</td><td>8,150</td><td>0</td><td>0.000</td></tr>
+                                        <tr style="font-weight:600; border-top:2px solid var(--border-medium)"><td>Total</td><td>223,800</td><td>&mdash;</td><td>2.426</td></tr>
+                                    </tbody>
+                                </table>
+                                <p style="margin-top:0.75rem;"><strong>Fossil baseline</strong> calculated using diesel emission factors: 170 g/km for vans, 250 g/km for trucks. Bicycle/cargo bike distances are included at the van rate (assuming they'd be done by van in a conventional fleet).</p>
+                                <p style="margin-top:0.75rem;"><strong>Per-delivery emissions</strong>: 2,426,000 g &divide; 30,730 deliveries = ~79 g CO&#8322;. PRIO ETT (solo) deliveries bear full trip emissions (~125 g). Consolidated deliveries (avg 2.25 orders/trip) average ~56 g each.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            Notes &amp; Limitations
+                            <svg class="chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8l4 4 4-4"/></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-content-inner">
+                                <ul style="list-style:disc; padding-left:1.25rem; display:flex; flex-direction:column; gap:0.5rem;">
+                                    <li>Distances are order-level (sender to receiver). Actual driving distances may differ slightly due to routing, deadhead mileage, and multi-stop optimisation.</li>
+                                    <li>458 orders (1.5%) had missing distance data and are excluded from distance/emission totals but included in delivery counts.</li>
+                                    <li>The 2022 baseline (46.9t) was calculated under a different scope that included some partner volumes. The 93.9% figure compares 2025 own-fleet emissions to a theoretical fossil baseline for the same delivery volume.</li>
+                                    <li>Scope 3 emissions (vehicle manufacturing, infrastructure, upstream energy) are not included in this report.</li>
+                                    <li>Swedish electricity emission factor based on Energimyndigheten / IEA data for the Nordic grid mix.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            Company Snapshot (2024)
+                            <svg class="chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8l4 4 4-4"/></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-content-inner">
+                                <table>
+                                    <tbody>
+                                        <tr><td>Turnover</td><td>26.7M SEK</td></tr>
+                                        <tr><td>Result after financial items</td><td>737K SEK</td></tr>
+                                        <tr><td>Equity ratio</td><td>46.4%</td></tr>
+                                        <tr><td>Average employees</td><td>18</td></tr>
+                                        <tr><td>Headquarters</td><td>Adlerbethsgatan 21, Stockholm</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">PRIORITAIRE</div>
+                    <p>Premium sustainable logistics in Stockholm. Delivering responsibly since 2018.</p>
+                    <p style="margin-top:1rem;">
+                        <a href="mailto:order@prioritaire.se">order@prioritaire.se</a><br>
+                        <a href="tel:+4681414 16">+46 8 14 14 16</a>
+                    </p>
+                </div>
+                <div>
+                    <h4>Hours</h4>
+                    <p>
+                        <strong style="color:#fff">Office:</strong> Mon&ndash;Fri 07:30&ndash;18:00<br>
+                        <strong style="color:#fff">Delivery:</strong> Mon&ndash;Fri 08:00&ndash;18:00<br>
+                        <strong style="color:#fff">On-call:</strong> Mon&ndash;Fri 18:00&ndash;22:00<br>
+                        Sat&ndash;Sun 09:00&ndash;19:00
+                    </p>
+                </div>
+                <div>
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="https://www.prioritaire.se/">Home</a></li>
+                        <li><a href="https://www.prioritaire.se/om-oss">About Us</a></li>
+                        <li><a href="https://www.prioritaire.se/integritetspolicy">Privacy Policy</a></li>
+                        <li><a href="https://www.prioritaire.se/allmanna-villkor">General Terms</a></li>
+                        <li><a href="https://www.prioritaire.se/hallbarhetspolicy">Sustainability Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2025 Prioritaire AB. All rights reserved.</span>
+                <div class="partner-logos">
+                    <span>PostNord</span>
+                    <span>DHL</span>
+                    <span>FedEx</span>
+                    <span>UPS</span>
+                    <span>DSV</span>
+                    <span>Bring</span>
+                    <span>TNT</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+    (function() {
+        'use strict';
+
+        // ===== HEADER SCROLL EFFECT =====
+        const header = document.getElementById('site-header');
+        let lastScroll = 0;
+        window.addEventListener('scroll', function() {
+            const scrollY = window.scrollY;
+            if (scrollY > 40) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            lastScroll = scrollY;
+        }, { passive: true });
+
+        // ===== INTERSECTION OBSERVER FOR ANIMATIONS =====
+        const animateElements = document.querySelectorAll('.animate-in');
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.15,
+            rootMargin: '0px 0px -40px 0px'
+        });
+        animateElements.forEach(function(el) { observer.observe(el); });
+
+        // ===== NUMBER COUNTER ANIMATION =====
+        function animateCounter(el) {
+            const target = parseFloat(el.dataset.count);
+            const decimals = parseInt(el.dataset.decimals) || 0;
+            const suffix = el.dataset.suffix || '';
+            const useSeparator = el.dataset.separator === 'true';
+            const duration = 1800;
+            const startTime = performance.now();
+
+            function easeOutCubic(t) {
+                return 1 - Math.pow(1 - t, 3);
+            }
+
+            function formatNumber(num) {
+                let formatted = num.toFixed(decimals);
+                if (useSeparator) {
+                    const parts = formatted.split('.');
+                    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+                    formatted = parts.join('.');
+                }
+                return formatted + suffix;
+            }
+
+            function update(currentTime) {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                const easedProgress = easeOutCubic(progress);
+                const current = target * easedProgress;
+                el.textContent = formatNumber(current);
+                if (progress < 1) {
+                    requestAnimationFrame(update);
+                }
+            }
+            requestAnimationFrame(update);
+        }
+
+        const counterElements = document.querySelectorAll('[data-count]');
+        const counterObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        counterElements.forEach(function(el) { counterObserver.observe(el); });
+
+        // ===== BAR CHART ANIMATION =====
+        const barFills = document.querySelectorAll('.bar-fill');
+        const barObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    const fills = entry.target.querySelectorAll('.bar-fill');
+                    fills.forEach(function(bar, i) {
+                        setTimeout(function() {
+                            bar.style.width = bar.dataset.width + '%';
+                        }, i * 100);
+                    });
+                    barObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
+        const barChart = document.getElementById('delivery-bars');
+        if (barChart) barObserver.observe(barChart);
+
+        // ===== DONUT CHART ANIMATION =====
+        const donutSegments = document.querySelectorAll('.donut-segment');
+        const circumference = 2 * Math.PI * 90; // 565.49
+        const donutObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    donutSegments.forEach(function(seg, i) {
+                        const value = parseFloat(seg.dataset.value);
+                        const offset = parseFloat(seg.dataset.offset);
+                        setTimeout(function() {
+                            seg.style.transition = 'stroke-dasharray 1.2s cubic-bezier(0.4, 0, 0.2, 1)';
+                            seg.setAttribute('stroke-dasharray', value + ' ' + (circumference - value));
+                            seg.setAttribute('stroke-dashoffset', -offset);
+                        }, i * 80);
+                    });
+                    donutObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.3 });
+        const donutChart = document.getElementById('donut-chart');
+        if (donutChart) donutObserver.observe(donutChart);
+
+        // ===== COMPARISON BAR ANIMATION =====
+        const compChart = document.getElementById('comparison-chart');
+        const compObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    const bars = entry.target.querySelectorAll('.comparison-bar');
+                    bars.forEach(function(bar, i) {
+                        setTimeout(function() {
+                            bar.style.height = bar.dataset.height + 'px';
+                        }, i * 300);
+                    });
+                    compObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
+        if (compChart) compObserver.observe(compChart);
+
+        // ===== ACCORDION =====
+        document.querySelectorAll('.accordion-trigger').forEach(function(trigger) {
+            trigger.addEventListener('click', function() {
+                const item = this.parentElement;
+                const content = item.querySelector('.accordion-content');
+                const isOpen = item.classList.contains('open');
+
+                // Close all
+                document.querySelectorAll('.accordion-item').forEach(function(ai) {
+                    ai.classList.remove('open');
+                    ai.querySelector('.accordion-content').style.maxHeight = null;
+                    ai.querySelector('.accordion-trigger').setAttribute('aria-expanded', 'false');
+                });
+
+                // Open clicked (if it was closed)
+                if (!isOpen) {
+                    item.classList.add('open');
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    this.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+
+        // ===== SMOOTH SCROLL =====
+        document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 80;
+                    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+                    window.scrollTo({ top: top, behavior: 'smooth' });
+                }
+            });
+        });
+
+    })();
+    </script>
+</body>
+</html>
